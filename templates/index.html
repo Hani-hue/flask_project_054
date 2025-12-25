@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Project Flask Sederhana</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+
+<body>
+    <div class="card">
+        <h2>Form Input Flask</h2>
+
+        <form method="POST">
+            <input type="text" name="input_data" placeholder="Ketik sesuatu..." required>
+
+            <button type="submit">Kirim Data</button>
+        </form>
+
+        {% if hasil %}
+        <p class="label-hasil">{{ hasil }}</p>
+        {% endif %}
+    </div>
+</body>
+
+</html>
